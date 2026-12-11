@@ -2,7 +2,7 @@
 
 An analysis of six years of U.S. emergency room data on weight lifting and exercise equipment, built with MySQL and Power BI, with recommendations for a gym operator.
 
-![Overview page](images/overview.png)
+
 
 ## Question
 
@@ -50,8 +50,7 @@ Run a six-month pilot at one gym, with a comparison gym, and track incident repo
 
 ## Dashboard
 
-![Who and where](images/who_and_where.png)
-![Severity](images/severity.png)
+
 
 A PDF export of the full dashboard is in `neiss_dashboard.pdf`.
 
